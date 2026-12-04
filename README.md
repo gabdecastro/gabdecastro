@@ -2,8 +2,6 @@
 
 **Desenvolvedor Backend | Arquitetura de Software · Sistemas Distribuídos · IA Aplicada (RAG & Multi-Agentes)**
 
-Mais de **5 anos de experiência** construindo APIs RESTful escaláveis, arquiteturas assíncronas orientadas a eventos, pipelines de dados de alto volume (**+30M de registros**) e soluções de inteligência documental com LLMs. Bacharel em Ciência da Computação (IESB) e pós-graduando em **Arquitetura de Software**.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gabrielcastroo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielcastroo/)
 [![Email](https://img.shields.io/badge/Email-gabrielcastrog2%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gabrielcastrog2@gmail.com)
 
